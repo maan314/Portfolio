@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(pkill -f \"next dev\")",
+      "Bash(npm list:*)",
+      "Bash(curl -s http://localhost:3001)",
+      "Bash(taskkill //F //IM node.exe)",
+      "Bash(taskkill:*)",
+      "Bash(netstat -ano)",
+      "WebFetch(domain:sawad.framer.website)",
+      "mcp__ide__getDiagnostics",
+      "WebSearch",
+      "Bash(ls -la public/*.pdf)"
+    ]
+  }
+}
